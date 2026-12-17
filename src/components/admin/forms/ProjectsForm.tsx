@@ -264,7 +264,7 @@ export function ProjectsForm() {
             <TextAreaField
               label="Description"
               htmlFor={`proj-description-${project.id}`}
-              hint="## heading, ### subheading, - list item, **bold**, [link](https://...)"
+              hint="## heading, ### subheading, - list item, **bold**, [link](https://...), ![caption](image link) on its own line"
               rows={12}
               value={project.description ?? ""}
               onChange={(e) => update(project.id, { description: e.target.value || undefined })}

@@ -47,6 +47,22 @@ export function WriteUp({ blocks }: { blocks: WriteUpBlock[] }) {
                 ))}
               </ul>
             );
+          case "img":
+            // The caption describes the picture, so the image itself is decorative to screen readers;
+            // the link opens it full size.
+            return (
+              <figure key={index}>
+                <a
+                  href={block.src}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Open full size: ${block.caption || "picture"}`}
+                >
+                  <img src={block.src} alt="" loading="lazy" />
+                </a>
+                {block.caption && <figcaption>{inline(block.caption)}</figcaption>}
+              </figure>
+            );
           default:
             return <p key={index}>{inline(block.text)}</p>;
         }

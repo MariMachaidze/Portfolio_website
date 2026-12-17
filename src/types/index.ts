@@ -153,7 +153,7 @@ export interface Project {
   featured?: boolean;
   /** Card links to the project's own page (/projects/<slug>) as well as its repository. */
   detailPage?: boolean;
-  /** Write-up on the project's own page. Supports ## headings, ### subheadings, - lists, **bold**, `code` and [links](https://...). */
+  /** Write-up on the project's own page. Supports ## headings, ### subheadings, - lists, **bold**, `code`, [links](https://...) and ![caption](image link) pictures. */
   description?: string;
   /** Photo dump, laid out 2-per-row next to the description. */
   gallery?: ProjectGalleryImage[];
