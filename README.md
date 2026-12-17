@@ -1,6 +1,6 @@
-# Portfolio Website
+# Mariam's Website
 
-A personal portfolio site built with React, TypeScript, Vite, and Tailwind CSS. The homepage is a single scrolling page (Hero → Skills → Experience → Projects → X feed → Contact); React Router is used only for individual project detail pages at `/projects/:slug`.
+A personal website built with React, TypeScript, Vite, and Tailwind CSS. The homepage is a single scrolling page (Hero → Skills → Experience → Projects → X feed → Contact); React Router is used only for individual project detail pages at `/projects/:slug`.
 
 ## Running it locally
 

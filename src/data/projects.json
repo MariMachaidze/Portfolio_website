@@ -103,10 +103,10 @@
   },
   {
     "id": "676bd3f7-3697-4ac9-84af-c8685e6ecd3c",
-    "slug": "portfolio-website",
-    "title": "This Portfolio and Its Admin Panel",
+    "slug": "mariams-website",
+    "title": "Mariam's Website and Its Admin Panel",
     "category": "Full stack · Web",
-    "summary": "The site you are reading. A React and TypeScript portfolio with a hidden admin panel behind a password and an authenticator code, where every save is a GitHub commit that rebuilds and redeploys the site in about a minute.",
+    "summary": "The site you are reading. A React and TypeScript personal website with a hidden admin panel behind a password and an authenticator code, where every save is a GitHub commit that rebuilds and redeploys the site in about a minute.",
     "coverSeed": "Portfolio",
     "status": "finished",
     "startDate": "2026-09",
